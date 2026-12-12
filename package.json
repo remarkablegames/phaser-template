@@ -15,16 +15,16 @@
   },
   "homepage": "https://remarkablegames.org/phaser-template/",
   "dependencies": {
-    "phaser": "4.2.1",
+    "phaser": "4.3.0",
     "phaser-jsx": "1.0.6"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-simple-import-sort": "14.0.0",
     "husky": "9.1.7",
